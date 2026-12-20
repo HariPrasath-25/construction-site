@@ -1,0 +1,35 @@
+{
+  "name": "BuildLedger — Construction SaaS",
+  "short_name": "BuildLedger",
+  "description": "All-in-one construction financial, site operations, procurement, labor, and billing workspace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Site Ops & DPR",
+      "short_name": "DPR",
+      "url": "/site-ops"
+    },
+    {
+      "name": "Cashbook Ledger",
+      "short_name": "Cashbook",
+      "url": "/ledger"
+    },
+    {
+      "name": "Alerts Inbox",
+      "short_name": "Alerts",
+      "url": "/alerts"
+    }
+  ]
+}
